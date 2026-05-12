@@ -1,0 +1,19 @@
+version: 2
+sources:
+  - name: jaffle_shop
+    description: Sample sandwich-shop data from dbt Labs.
+    database: dbt-tutorial
+    schema: jaffle_shop
+    tables:
+      - name: customers
+        description: One record per customer.
+      - name: orders
+        description: One record per order.
+
+  - name: stripe
+    description: Sample payment data from dbt Labs.
+    database: dbt-tutorial
+    schema: stripe
+    tables:
+      - name: payment
+        description: One record per payment, tied to an order.
